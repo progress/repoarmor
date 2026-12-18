@@ -1,4 +1,4 @@
-# RepoArmor
+# Progress RepoArmor
 
 A CLI tool for managing TruffleHog secret scanning results with a rich terminal interface.
 
